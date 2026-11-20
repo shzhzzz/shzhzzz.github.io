@@ -1,31 +1,22 @@
----
-layout: compress
----
-
-{% include base_path %}
-
 <!doctype html>
-<html lang="{{ site.locale | slice: 0,2 }}" class="no-js">
-  <head>
-    {% include head.html %}
-    {% include head/custom.html %}
-  </head>
-
-  <body>
-
-    {% include browser-upgrade.html %}
-    {% include masthead.html %}
-
-    {{ content }}
-
-    <div class="page__footer">
-      <footer>
-        {% include footer/custom.html %}
-        {% include footer.html %}
-      </footer>
-    </div>
-
-    {% include scripts.html %}
-
-  </body>
+<html lang="{{ page.lang | default: site.locale | escape }}">
+<head>
+  {% include head.html %}
+</head>
+<body>
+  <header class="masthead">
+    <nav aria-label="Main navigation">
+      <a href="{{ '/' | relative_url }}">{{ site.title | escape }}</a>
+      {% if site.posts.size > 0 %}<a href="{{ '/blog/' | relative_url }}">Blog</a>{% endif %}
+    </nav>
+  </header>
+  <main id="main">
+    {% include author-profile.html %}
+    <article class="page">
+      <h1>{{ page.title | escape }}</h1>
+      {{ content }}
+    </article>
+  </main>
+  {% include footer.html %}
+</body>
 </html>

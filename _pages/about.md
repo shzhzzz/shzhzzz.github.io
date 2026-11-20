@@ -1,8 +1,7 @@
 ---
 permalink: /
 title: "Zehua Shang / 尚泽华"
-author_profile: true
-redirect_from: 
+redirect_from:
   - /about/
   - /about.html
 ---
@@ -33,7 +32,7 @@ PrePrints
 ======
 * Critical-Round Special Soundness for Multi-Round Proofs
 :   Masayuki Abe, David Balbás, Dung Bui, Miyako Ohkubo, <u>Zehua Shang</u>, Akira Takahashi, Mehdi Tibouchi
-:   **Preprint** [[ePrint]](http://eprint.iacr.org/2026/1679)
+:   **Preprint** [[ePrint]](https://eprint.iacr.org/2026/1679)
 
 Publications
 ======
